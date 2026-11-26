@@ -1,0 +1,16 @@
+CHANCE|C1|Advance to GO|MOVE_TO|GO
+CHANCE|C2|Go back 3 squares|MOVE_BY|-3
+CHANCE|C3|Take the nearest metro|NEAREST|TRANSIT
+CHANCE|C4|Speeding fine on Sheikh Zayed Road|PAY|15
+CHANCE|C5|Visit the Louvre Museum|MOVE_TO|Louvre Museum
+CHANCE|C6|Traffic diversion, play reverses|REVERSE|
+CHANCE|C7|Bank error in your favour|COLLECT|100
+CHANCE|C8|Recall the last three cards|RECALL|
+COMMUNITY|K1|Research grant awarded|COLLECT|200
+COMMUNITY|K2|Host a dinner for everyone|PAY_EACH|50
+COMMUNITY|K3|Birthday gifts from each player|COLLECT_EACH|10
+COMMUNITY|K4|Go directly to Jail|GO_TO_JAIL|
+COMMUNITY|K5|Get out of Jail free|JAIL_FREE|
+COMMUNITY|K6|Car service fees|PAY|50
+COMMUNITY|K7|Eid gift from family|COLLECT|50
+COMMUNITY|K8|Desert trip to Al Ain Oasis|MOVE_TO|Al Ain Oasis
