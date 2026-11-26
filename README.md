@@ -2,11 +2,7 @@
 
 **A console version of Monopoly set in Abu Dhabi, built on hand-written linked data structures and recursive game logic.**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Data Structures](https://img.shields.io/badge/Data%20Structures-Linked%20Lists%20%26%20Queues-blue)
-![Course](https://img.shields.io/badge/CSC301-Data%20Structures-lightgrey)
-
-
+![Monopoly Gameplay](media/Monopoly_Game.gif)
 
 ## Overview
 Monopoly maps naturally onto linked data structures. The board loops forever, the turn order keeps cycling, and a drawn card goes to the bottom of its deck. For this data structures assignment, my partner and I built a playable Monopoly game for 2–6 players with Abu Dhabi landmarks (Corniche Road, Yas Island, Louvre Abu Dhabi, and the Metro lines). We implemented these structures ourselves instead of using `java.util` collections.
